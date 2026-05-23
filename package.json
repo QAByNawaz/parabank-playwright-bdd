@@ -1,0 +1,21 @@
+{
+  "name": "parabank-playwright-bdd",
+  "version": "1.0.0",
+  "description": "ParaBank Automation Assignment using Playwright + TypeScript + BDD + POM",
+  "main": "index.js",
+    "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --world-parameters '{\"headless\":false}'",
+    "test:report": "cucumber-js --format html:reports/report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2"
+  }
+}
